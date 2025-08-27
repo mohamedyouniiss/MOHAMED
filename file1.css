@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #87CEEB 50%, #d3d3d3 50%); 
+  /* #87CEEB = سماوي ، #d3d3d3 = رمادي فاتح */
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+/* النص في نص الشاشة فوق */
+.top-center {
+  position: absolute;
+  top: 20%;               /* يخليه في الجزء العلوي */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: #333;            /* لون الخط */
+}
+
+.top-center h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.top-center p {
+  margin: 8px 0 0 0;
+  font-size: 1.1rem;
+}
+
+
